@@ -1,0 +1,66 @@
+[
+    {
+        "Id": "sha256:f603a61590af41c726dca7900c169a4c4768f834e540170da73e295f6726ba9b",
+        "RepoTags": [
+            "nginx:latest"
+        ],
+        "RepoDigests": [
+            "nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-11-24T04:17:59.891849178Z",
+        "Config": {
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.31.10",
+                "NJS_VERSION=1.0.2",
+                "NJS_RELEASE=1~trixie",
+                "ACME_VERSION=0.4.2",
+                "PKG_RELEASE=1~trixie",
+                "DYNPKG_RELEASE=1~trixie"
+            ],
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "nginx",
+                "-g",
+                "daemon off;"
+            ],
+            "Labels": {
+                "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>"
+            },
+            "StopSignal": "SIGQUIT"
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 163249658,
+        "GraphDriver": {
+            "Data": {
+                "LowerDir": "/var/lib/docker/overlay2/fdcde162fd21d9efee8a93e1f3d7cbe62ff5ca075a9e019d490e5b66994e107f/diff:/var/lib/docker/overlay2/ad976726c9fbabcc2caf06dc44d14e975879784d1c95329dd1747db7a10c1149/diff:/var/lib/docker/overlay2/467a093ef9febcaa0a871e78d9ad2b6efde85be8064f69dc4b1925600a85afd7/diff:/var/lib/docker/overlay2/ae5feebbfbe9b694407b262aa21e7ddf871927c83069c2533018eb8667633e9c/diff:/var/lib/docker/overlay2/29c57c1280eec81b6744247b4a3e42a8882212b150b678e4a0a82058105449eb/diff:/var/lib/docker/overlay2/d9353cc0a22ea3ecc9e1c0d43c6de37ad89fdb934c6a91dea07d8d99bb74da96/diff",
+                "MergedDir": "/var/lib/docker/overlay2/f41096fddcca825ea0a22ffb47f7f5d4d59be998a3a22206daab0dc21a8ba760/merged",
+                "UpperDir": "/var/lib/docker/overlay2/f41096fddcca825ea0a22ffb47f7f5d4d59be998a3a22206daab0dc21a8ba760/diff",
+                "WorkDir": "/var/lib/docker/overlay2/f41096fddcca825ea0a22ffb47f7f5d4d59be998a3a22206daab0dc21a8ba760/work"
+            },
+            "Name": "overlay2"
+        },
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:54ae9782e24f4abba5eebc5cc388f983b590abb011b69f20e0e592240bb7a698",
+                "sha256:bba238111cf415a3c9a27b9e463c6f28997f14b9b3c61023103366554a917c49",
+                "sha256:1750bf60b7b89a8fa8b8bb4109abecb65f4c7255303a1a62604fcc25b8a9784c",
+                "sha256:14f0f60f6c5f88654305c0ec47d4da93555f8706f7a44af0b56e08fcc83e30a9",
+                "sha256:83c1f92a0e9210afa99f00e187a2ebb7da882ddeaacd46670e93831c855e6afb",
+                "sha256:0a687f8b7674ec7830ac656f3a165bd5e79d706c9e434291d440f0163d5afb7d",
+                "sha256:7bd4abec7134e6c6e95f5c718524ed6ab802786e2290c9a68db715f7d24d5b53"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "0001-01-01T00:00:00Z"
+        }
+    }
+]
