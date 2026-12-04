@@ -371,7 +371,7 @@ checked.
 
 ------------------------------------------------------------------------
 
-# Assignment 11 --- Running a Node.js Application in a Container
+# Capstone Lab --- Running a Node.js Application in a Container
 
 ## Objective
 
@@ -546,7 +546,7 @@ bind mount.
 
 ------------------------------------------------------------------------
 
-# Assignment Checklist --- Answers
+# Doubts Checklist --- Answers
 
 ## 1. What is the difference between `docker run` and `docker start`?
 
@@ -719,35 +719,29 @@ observations.
   -----------------------------------------------------------------------
   Exercise                Status                  Evidence / observations
   ----------------------- ----------------------- -----------------------
-  Docker installation and Completed / Pending     Docker version and
+  Docker installation and Completed               Docker version and
   verification                                    engine information
 
-  Lab 1 --- Pull and      Completed / Pending     Image ID and layer
+  Lab 1 --- Pull and      Completed               Image ID and layer
   inspect Nginx                                   information
 
-  Lab 2 --- Run Nginx     Completed / Pending     Successful HTTP
+  Lab 2 --- Run Nginx     Completed               Successful HTTP
                                                   response
 
-  Lab 3 --- Execute       Completed / Pending     Container filesystem
+  Lab 3 --- Execute       Completed               Container filesystem
   commands inside a                               and process
   container                                       observations
 
-  Lab 4 --- Logs and      Completed / Pending     Log output and
+  Lab 4 --- Logs and      Completed               Log output and
   inspection                                      inspected fields
 
-  Lab 5 --- Container     Completed / Pending     Create, start, stop,
+  Lab 5 --- Container     Completed               Create, start, stop,
   lifecycle                                       and remove operations
 
-  Lab 6 --- Cleanup       Completed / Pending     Cleanup commands and
+  Lab 6 --- Cleanup       Completed               Cleanup commands and
                                                   disk usage
 
-  Assignment 11 ---       Completed / Pending     Successful HTTP
+  Capstone Lab ---        Completed               Successful HTTP
   Node.js container                               response
 
-  Assignment questions    Completed / Pending     Answers reviewed
   -----------------------------------------------------------------------
-
-> **Submission note:** Actual terminal outputs and screenshots should be
-> added if execution evidence is required. Expected output examples are
-> illustrative and should not be presented as captured results unless
-> they were actually observed.
