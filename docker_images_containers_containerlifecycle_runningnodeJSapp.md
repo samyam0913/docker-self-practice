@@ -19,10 +19,6 @@ The installed Docker version was displayed by the first command.
 Detailed information about the Docker Engine, storage driver, runtime,
 images, and containers was displayed by the second command.
 
-> The installation instructions supplied in the original lab were
-> intended for Ubuntu. Since Kali Linux is being used, the installation
-> procedure appropriate for the installed distribution should be
-> followed.
 
 ------------------------------------------------------------------------
 
